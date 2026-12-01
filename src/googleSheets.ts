@@ -2,15 +2,13 @@ export type SheetName = 'rsvp' | 'wishes';
 
 type SheetPayload = Record<string, string | number>;
 
-/**
- * Apps Script web app URL for the Isuru & Amanda sheet (google-apps-script/code.gs).
- * Set VITE_GOOGLE_SCRIPT_URL in .env / Vercel, or paste the /exec URL here.
- */
-const GOOGLE_SCRIPT_URL: string = import.meta.env.VITE_GOOGLE_SCRIPT_URL || '';
+// Apps Script web app for the Isuru & Amanda sheet (google-apps-script/code.gs).
+const GOOGLE_SCRIPT_URL =
+  'https://script.google.com/macros/s/AKfycbymlJF796nqYk8Z_UTd3MCo6soFRw2j4Yl3yLIPxAeYR_D2u8rOAsDtm3k84GPOi3UW6g/exec';
 
 export async function submitToGoogleSheet(sheet: SheetName, payload: SheetPayload): Promise<void> {
   if (!GOOGLE_SCRIPT_URL) {
-    throw new Error('Missing VITE_GOOGLE_SCRIPT_URL');
+    throw new Error('Missing GOOGLE_SCRIPT_URL');
   }
 
   const body = new URLSearchParams();

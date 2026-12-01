@@ -32,8 +32,9 @@ Sheet: https://docs.google.com/spreadsheets/d/1xQquKKNbcaxpGSlnBNWSTz213FOipcsg4
 3. Select the `setup` function and click **Run** (authorise when asked). This creates the
    **RSVP**, **Wishes** and **Summary** tabs with headers.
 4. **Deploy → New deployment → Web app** · Execute as: *Me* · Who has access: *Anyone*.
-5. Copy the `/exec` URL into `VITE_GOOGLE_SCRIPT_URL` in `.env` and in Vercel
-   (Project → Settings → Environment Variables), then redeploy the site.
+5. The `/exec` URL is hard-coded in `src/googleSheets.ts` (`GOOGLE_SCRIPT_URL`). If you create a
+   new deployment with a different URL, update it there and push.
 
+Wishes are only saved to the sheet; they are never shown on the website.
 Missing tabs or header rows are also recreated automatically on the next submission.
 After editing the script, use **Manage deployments → Edit → New version** so the URL stays the same.
