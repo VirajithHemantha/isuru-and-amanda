@@ -3,7 +3,7 @@ import { motion } from 'motion/react';
 import { GROOM_NAME, BRIDE_NAME, GROOM_PARENTS, BRIDE_PARENTS } from '../invitation';
 import { GROOM_PHOTO, BRIDE_PHOTO, Photo } from '../photos';
 
-const SCRIPT = "'Great Vibes', cursive";
+const SCRIPT = "'Allura', cursive";
 const SERIF = "'Cormorant Garamond', Georgia, serif";
 const GOLD = '#B98A2F';
 const GOLD_DEEP = '#8C6420';
@@ -45,7 +45,7 @@ const Person: React.FC<PersonProps> = ({ role, name, relation, parents, photo, f
     <span className="mt-4 uppercase font-bold text-[10px] sm:text-xs tracking-[0.3em]" style={{ color: GOLD }}>
       {role}
     </span>
-    <h3 className="leading-none mt-1" style={{ fontFamily: SCRIPT, color: GOLD_DEEP, fontSize: 'clamp(2.2rem,10vw,3.6rem)' }}>
+    <h3 className="leading-none mt-1" style={{ fontFamily: SCRIPT, color: GOLD_DEEP, fontSize: 'clamp(2.5rem,11vw,4rem)' }}>
       {name}
     </h3>
     <p className="mt-2 italic text-[13px] sm:text-base" style={{ fontFamily: SERIF, color: GOLD }}>

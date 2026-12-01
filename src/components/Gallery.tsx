@@ -55,7 +55,7 @@ export const Gallery: React.FC = () => {
   return (
     <section aria-label="Gallery" className="w-full bg-[#fbf6ec] py-10 sm:py-14">
       <div className="text-center mb-5 sm:mb-7 px-4">
-        <h2 className="leading-none" style={{ fontFamily: "'Great Vibes', cursive", color: GOLD_DEEP, fontSize: 'clamp(2.4rem,9vw,3.6rem)' }}>
+        <h2 className="leading-none" style={{ fontFamily: "'Allura', cursive", color: GOLD_DEEP, fontSize: 'clamp(2.4rem,9vw,3.6rem)' }}>
           Our Moments
         </h2>
         <p className="mt-2 text-[11px] uppercase tracking-[0.3em]" style={{ color: GOLD }}>

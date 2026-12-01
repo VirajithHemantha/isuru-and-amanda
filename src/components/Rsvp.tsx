@@ -78,7 +78,7 @@ export const Rsvp: React.FC = () => {
             transition={{ duration: 0.8 }}
             className="text-center mb-6 sm:mb-8"
           >
-            <h2 className="text-[2.6rem] sm:text-6xl mb-2 leading-none" style={{ color: GOLD_DEEP, fontFamily: "'Great Vibes', cursive" }}>
+            <h2 className="text-[2.6rem] sm:text-6xl mb-2 leading-none" style={{ color: GOLD_DEEP, fontFamily: "'Allura', cursive" }}>
               Kindly Respond
             </h2>
             <p className="text-sm sm:text-base font-light" style={{ color: INK }}>

@@ -57,7 +57,7 @@ export const HeroContent: React.FC = () => {
           <motion.h1
             variants={itemVariants}
             className="text-white leading-tight mt-1 whitespace-nowrap"
-            style={{ fontFamily: "'Great Vibes', cursive", fontSize: 'clamp(2.8rem, 12vw, 4.4rem)', ...shadow }}
+            style={{ fontFamily: "'Allura', cursive", fontSize: 'clamp(2.8rem, 12vw, 4.4rem)', ...shadow }}
           >
             {GROOM_NAME} <span className="text-[#E2C27A] text-[0.6em]">&amp;</span> {BRIDE_NAME}
           </motion.h1>

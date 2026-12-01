@@ -89,21 +89,21 @@ export const IntroVideo: React.FC<IntroVideoProps> = ({ onComplete, onStart }) =
                     
                     <h1 
                       className="text-[#a87b47] font-medium leading-none -mb-2 sm:-mb-4"
-                      style={{ fontFamily: "'Great Vibes', cursive", fontSize: "clamp(3.5rem, 15vw, 6rem)" }}
+                      style={{ fontFamily: "'Allura', cursive", fontSize: "clamp(3.5rem, 15vw, 6rem)" }}
                     >
                       {GROOM_NAME}
                     </h1>
                     
                     <span 
                       className="text-[#a87b47] text-2xl sm:text-3xl my-2"
-                      style={{ fontFamily: "'Great Vibes', cursive" }}
+                      style={{ fontFamily: "'Allura', cursive" }}
                     >
                       &amp;
                     </span>
                     
                     <h1 
                       className="text-[#a87b47] font-medium leading-none mb-8 mt-1"
-                      style={{ fontFamily: "'Great Vibes', cursive", fontSize: "clamp(3.5rem, 15vw, 6rem)" }}
+                      style={{ fontFamily: "'Allura', cursive", fontSize: "clamp(3.5rem, 15vw, 6rem)" }}
                     >
                       {BRIDE_NAME}
                     </h1>

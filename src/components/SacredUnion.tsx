@@ -3,7 +3,7 @@ import { motion } from 'motion/react';
 import { MapPin, ChevronRight } from 'lucide-react';
 import { GROOM_NAME, BRIDE_NAME, WEDDING } from '../invitation';
 
-const SCRIPT = "'Great Vibes', cursive";
+const SCRIPT = "'Allura', cursive";
 const LATIN = "'Cormorant Garamond', Georgia, serif";
 const GOLD_DEEP = '#8C6420';
 const GOLD = '#B98A2F';

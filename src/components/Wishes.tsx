@@ -58,7 +58,7 @@ export const Wishes: React.FC = () => {
           transition={{ duration: 0.8 }}
           className="text-center mb-8"
         >
-          <h2 className="text-[2.6rem] sm:text-6xl leading-none mb-3" style={{ color: GOLD_DEEP, fontFamily: "'Great Vibes', cursive" }}>
+          <h2 className="text-[2.6rem] sm:text-6xl leading-none mb-3" style={{ color: GOLD_DEEP, fontFamily: "'Allura', cursive" }}>
             Wishes &amp; Blessings
           </h2>
           <p className="text-sm sm:text-base font-light" style={{ color: INK }}>

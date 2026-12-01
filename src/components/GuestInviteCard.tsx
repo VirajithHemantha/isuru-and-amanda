@@ -5,7 +5,7 @@ const GOLD_DEEP = '#8C6420';
 const GOLD = '#B98A2F';
 const INK = '#5A4A33';
 const SERIF = "'Cormorant Garamond', Georgia, serif";
-const SCRIPT = "'Great Vibes', cursive";
+const SCRIPT = "'Allura', cursive";
 const GOLD_TEXT: React.CSSProperties = {
   backgroundImage: 'linear-gradient(170deg, #D8B45F 0%, #B98A2F 45%, #8C6420 100%)',
   WebkitBackgroundClip: 'text',
