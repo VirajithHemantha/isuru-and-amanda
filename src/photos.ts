@@ -17,13 +17,13 @@ const photo = (id: string, extra: Partial<Photo> = {}): Photo => ({
   ...extra,
 });
 
-export const HERO_PHOTO = photo('6580', { focus: '50% 25%' });
+export const HERO_PHOTO = photo('6585', { focus: '50% 25%' });
 export const GROOM_PHOTO = photo('6589', { focus: '50% 20%' });
 export const BRIDE_PHOTO = photo('6586', { focus: '50% 22%' });
 
 export const GALLERY: Photo[] = [
   photo('6594', { landscape: true }),
-  photo('6585'),
+  photo('6580'),
   photo('6592'),
   photo('6587'),
   photo('6590', { landscape: true }),

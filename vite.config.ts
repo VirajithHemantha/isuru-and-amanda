@@ -5,6 +5,7 @@ import {defineConfig, loadEnv, type Plugin} from 'vite';
 
 const SHARE_FAVICON_PATH = '/my/pexels-framesbygaurav-37380244.jpg';
 const SHARE_IMAGE_PATH = '/og-image.jpg';
+const DEFAULT_SITE_URL = 'https://isuru-and-amanda-weddinginvitation.vercel.app';
 
 function getSiteUrl(env: Record<string, string>): string {
   const configured = env.VITE_SITE_URL?.trim();
@@ -12,7 +13,7 @@ function getSiteUrl(env: Record<string, string>): string {
   // Vercel sets these at build time; the production domain is preferred so previews stay stable.
   const vercelHost = process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL;
   if (vercelHost) return `https://${vercelHost}`;
-  return '';
+  return DEFAULT_SITE_URL;
 }
 
 function siteMetaPlugin(siteUrl: string): Plugin {
